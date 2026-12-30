@@ -79,7 +79,7 @@ jobs:
                 offerName: ${{ env.offerName }}
                 token: ${{ secrets.GITHUB_TOKEN }}
                 workflowType: "build"
-            - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+            - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
               id: azure-login
               with:
                 creds: ${{ env.azureCredentials }}
@@ -203,7 +203,7 @@ jobs:
       if: always()
       runs-on: ubuntu-latest
       steps:
-        - uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        - uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
           id: azure-login
           with:
             creds: ${{ env.azureCredentials }}
